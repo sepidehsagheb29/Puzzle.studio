@@ -1,0 +1,12 @@
+{
+  "name": "PUZZLE STUDIO Kitchen Design Lab",
+  "short_name": "PUZZLE STUDIO",
+  "description": "Advanced interactive kitchen design studio",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f3ed",
+  "theme_color": "#59634a",
+  "icons": []
+}
